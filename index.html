@@ -1,0 +1,928 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MITRO (মিত্র) — Friends who stand with you.</title>
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Google Fonts: Space Grotesk, Barlow Condensed, DM Sans, IBM Plex Mono + Bengali support -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,600;0,700;0,800;1,700&family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,700;1,9..40,400&family=IBM+Plex+Mono:wght@400;500;600;700&family=JetBrains+Mono:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Noto+Sans+Bengali:wght@500;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+
+  <script src="scripts/tailwind-config.js"></script>
+
+  <link rel="stylesheet" href="styles/tokens.css" />
+  <link rel="stylesheet" href="styles/base.css" />
+  <link rel="stylesheet" href="styles/typography.css" />
+  <link rel="stylesheet" href="styles/components.css" />
+  <link rel="stylesheet" href="styles/animations.css" />
+  <link rel="stylesheet" href="styles/responsive.css" />
+  <link rel="stylesheet" href="styles/hero.css" />
+  <link rel="stylesheet" href="styles/categories.css" />
+  <link rel="stylesheet" href="styles/emergency.css" />
+  <link rel="stylesheet" href="styles/how-it-works.css" />
+  <link rel="stylesheet" href="styles/personal-helper.css" />
+  <link rel="stylesheet" href="styles/trusted-circle.css" />
+</head>
+<body class="text-ink selection:bg-amber selection:text-ink">
+
+  <header id="top-nav" class="production-nav">
+    <div class="production-nav-row">
+      <button class="production-brand" type="button" onclick="navigateTo('landing'); closeDrawer();" aria-label="MITRO home">
+        mitro.<span lang="bn">মিত্র</span>
+      </button>
+      <nav class="production-links" aria-label="Primary navigation">
+        <button class="nav-link" data-nav="how-it-works" type="button" onclick="navigateTo('how-it-works')">How It Works</button>
+        <button class="nav-link" data-nav="trusted-circle" type="button" onclick="navigateTo('trusted-circle')">Trusted Circle</button>
+        <button class="nav-link" data-nav="resources" type="button" onclick="navigateTo('resources')">Resources</button>
+        <button class="nav-link" data-nav="about" type="button" onclick="navigateTo('about')">About</button>
+      </nav>
+      <div class="production-actions">
+        <button class="production-pill btn-editorial production-register" type="button" onclick="navigateTo('register'); closeDrawer();">Register</button>
+        <button class="production-pill btn-editorial production-emergency" type="button" onclick="navigateTo('emergency'); closeDrawer();">Get Help Now</button>
+        <button id="drawerToggleBtn" class="production-pill production-menu" type="button" aria-expanded="false" aria-controls="mobileNavDrawer">Menu</button>
+      </div>
+    </div>
+    <nav id="mobileNavDrawer" class="hidden" aria-label="More navigation">
+      <button type="button" onclick="navigateTo('landing'); closeDrawer();">Home</button>
+      <button type="button" onclick="navigateTo('how-it-works'); closeDrawer();">How It Works</button>
+      <button type="button" onclick="navigateTo('trusted-circle'); closeDrawer();">Trusted Circle</button>
+      <button type="button" onclick="navigateTo('resources'); closeDrawer();">Resources</button>
+      <button type="button" onclick="navigateTo('about'); closeDrawer();">About</button>
+      <button type="button" onclick="navigateTo('privacy'); closeDrawer();">Privacy</button>
+      <button type="button" onclick="navigateTo('register'); closeDrawer();">Register</button>
+      <button type="button" onclick="navigateTo('login'); closeDrawer();">Log In</button>
+    </nav>
+  </header>
+
+  <!-- ==================== MAIN VIEWPORT CONTAINER ==================== -->
+  <main id="appMain">
+
+    <!-- =====================================================================
+         VIEW 1: COMPLETE 13-SECTION EDITORIAL LANDING PAGE
+         ===================================================================== -->
+    <div id="view-landing" class="page-view">
+
+      <section class="production-hero" aria-labelledby="hero-heading">
+        <div class="production-intro">
+          <p class="production-eyebrow">YOUR DIGITAL SAFETY COMPANION</p>
+          <h1 id="hero-heading" aria-label="You don't have to do this alone.">
+            <span class="production-headline-line" aria-hidden="true"><span class="production-headline-reserve">You don't have</span><span class="production-headline-typed"></span></span>
+            <span class="production-headline-line" aria-hidden="true"><span class="production-headline-reserve">to do this</span><span class="production-headline-typed"></span></span>
+            <span class="production-headline-line" aria-hidden="true"><span class="production-headline-reserve">alone.</span><span class="production-headline-typed"></span></span>
+          </h1>
+          <p>Find trusted support and safe next steps when digital abuse puts you at risk.</p>
+          <a class="production-pill btn-editorial production-explore" href="#sec-categories">
+            Explore Support <span aria-hidden="true">↗</span>
+          </a>
+        </div>
+
+        <figure class="production-scene" id="production-scene">
+          <div class="production-type" aria-hidden="true"><span>NEVER</span><span>ALONE.</span></div>
+          <div class="production-cast">
+            <div class="production-actor production-actor--friend" data-hero-actor="friend">
+              <div class="production-entrance"><div class="production-idle">
+                <img src="assets/characters/friend/production_v02/friend_hero_v02.webp" width="721" height="1000" alt="Trusted friend in a navy jacket and sunglasses" decoding="async">
+              </div></div>
+            </div>
+            <div class="production-actor production-actor--survivor" data-hero-actor="survivor">
+              <div class="production-entrance"><div class="production-idle">
+                <img src="assets/characters/survivor/production_v02/survivor_hero_v02.webp" width="732" height="1000" alt="Survivor looking down at her smartphone" decoding="async" fetchpriority="high">
+              </div></div>
+            </div>
+            <div class="production-actor production-actor--helper" data-hero-actor="helper">
+              <div class="production-entrance"><div class="production-idle">
+                <img src="assets/characters/helper/production_v02/helper_hero_v02.webp" width="734" height="1000" alt="Personal helper in a coral hijab holding a phone" decoding="async">
+              </div></div>
+            </div>
+            <div class="production-actor production-actor--guide" data-hero-actor="guide">
+              <div class="production-entrance"><div class="production-idle">
+                <img src="assets/characters/guide/production_v02/guide_hero_v02.webp" width="742" height="1000" alt="Digital safety guide in glasses holding a notebook" decoding="async">
+              </div></div>
+            </div>
+          </div>
+          <div class="production-type production-outline" aria-hidden="true"><span>NEVER</span><span>ALONE.</span></div>
+          <div class="production-bubble" data-hero-bubble aria-hidden="true">You are not alone.</div>
+          <div class="production-sr" role="group" aria-label="Illustrative prototype story transcript">
+            <ol>
+              <li>Survivor: I need help... But where do I turn?</li>
+              <li>Personal helper: I'm here to listen.</li>
+              <li>Trusted friend: We're here for you.</li>
+              <li>Digital safety guide: Let's explore your options.</li>
+              <li>Together: You are not alone.</li>
+            </ol>
+          </div>
+          <figcaption class="production-caption">
+            <span>Illustrative prototype story</span>
+            <button type="button" data-hero-toggle hidden>Pause</button>
+            <button type="button" data-hero-replay hidden>Replay</button>
+          </figcaption>
+        </figure>
+
+        <dl class="production-features">
+          <div><dt>Emergency Support</dt><dd>No registration required.</dd></div>
+          <div><dt>Personal Helper</dt><dd>Choose your preference.</dd></div>
+          <div><dt>Trusted Circle</dt><dd>Your people. Your choice.</dd></div>
+        </dl>
+      </section>
+
+      <!-- ---------- SECTION 03: DIGITAL ABUSE CATEGORIES ---------- -->
+      <section id="sec-categories" aria-labelledby="cat-heading">
+        <div class="category-section-inner">
+          <header class="category-section-header">
+            <div>
+              <p class="category-label">01 / UNDERSTANDING YOUR SITUATION</p>
+              <h2 id="cat-heading">What are you facing?</h2>
+            </div>
+            <p>Choose the situation that best describes your experience. You can explore your options without sharing personal details.</p>
+          </header>
+
+          <div id="tfgbvCategoryGrid" class="category-grid">
+            <button type="button" class="category-card" data-category="harassment" aria-pressed="true" aria-controls="activeCategoryPanel" aria-labelledby="category-harassment-action category-harassment-title" aria-describedby="category-harassment-desc">
+              <svg viewBox="0 0 24 24" aria-hidden="true" class="category-icon"><path d="M4 5h16v11H9l-5 4V5Z"/><path d="M8 10h8m-8 3h5"/></svg>
+              <span class="category-card-title" id="category-harassment-title">Online Harassment</span>
+              <span class="category-card-description" id="category-harassment-desc">Repeated hostile messages, threatening comments or coordinated pile-ons.</span>
+              <span class="category-card-action"><span id="category-harassment-action">View first steps</span><span aria-hidden="true" class="category-arrow">→</span></span>
+            </button>
+            <button type="button" class="category-card" data-category="leaks" aria-pressed="false" aria-controls="activeCategoryPanel" aria-labelledby="category-leaks-action category-leaks-title" aria-describedby="category-leaks-desc">
+              <svg viewBox="0 0 24 24" aria-hidden="true" class="category-icon"><rect x="5" y="10" width="14" height="10" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3m-4 4v2"/></svg>
+              <span class="category-card-title" id="category-leaks-title">Leaked Private Images</span>
+              <span class="category-card-description" id="category-leaks-desc">Private images or videos shared without your permission.</span>
+              <span class="category-card-action"><span id="category-leaks-action">View first steps</span><span aria-hidden="true" class="category-arrow">→</span></span>
+            </button>
+            <button type="button" class="category-card" data-category="deepfakes" aria-pressed="false" aria-controls="activeCategoryPanel" aria-labelledby="category-deepfakes-action category-deepfakes-title" aria-describedby="category-deepfakes-desc">
+              <svg viewBox="0 0 24 24" aria-hidden="true" class="category-icon"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="m5 17 5-5 3 3 2-2 4 4m-2-9h.01"/></svg>
+              <span class="category-card-title" id="category-deepfakes-title">AI-Generated Fake Images</span>
+              <span class="category-card-description" id="category-deepfakes-desc">Fake or manipulated images or videos made to harm or humiliate you.</span>
+              <span class="category-card-action"><span id="category-deepfakes-action">View first steps</span><span aria-hidden="true" class="category-arrow">→</span></span>
+            </button>
+            <button type="button" class="category-card" data-category="impersonation" aria-pressed="false" aria-controls="activeCategoryPanel" aria-labelledby="category-impersonation-action category-impersonation-title" aria-describedby="category-impersonation-desc">
+              <svg viewBox="0 0 24 24" aria-hidden="true" class="category-icon"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="8.5" cy="10" r="1.5"/><path d="M6 15a2.5 2.5 0 0 1 5 0m3-5h4m-4 4h4"/></svg>
+              <span class="category-card-title" id="category-impersonation-title">Impersonation</span>
+              <span class="category-card-description" id="category-impersonation-desc">Someone uses your name, photos or identity to pose as you online.</span>
+              <span class="category-card-action"><span id="category-impersonation-action">View first steps</span><span aria-hidden="true" class="category-arrow">→</span></span>
+            </button>
+            <button type="button" class="category-card" data-category="blackmail" aria-pressed="false" aria-controls="activeCategoryPanel" aria-labelledby="category-blackmail-action category-blackmail-title" aria-describedby="category-blackmail-desc">
+              <svg viewBox="0 0 24 24" aria-hidden="true" class="category-icon"><path d="M12 3 2.8 19h18.4L12 3Zm0 6v4m0 3h.01"/></svg>
+              <span class="category-card-title" id="category-blackmail-title">Blackmail / Sextortion</span>
+              <span class="category-card-description" id="category-blackmail-desc">Someone threatens to share private material or demands money, images or another action.</span>
+              <span class="category-card-action"><span id="category-blackmail-action">View first steps</span><span aria-hidden="true" class="category-arrow">→</span></span>
+            </button>
+            <button type="button" class="category-card" data-category="stalking" aria-pressed="false" aria-controls="activeCategoryPanel" aria-labelledby="category-stalking-action category-stalking-title" aria-describedby="category-stalking-desc">
+              <svg viewBox="0 0 24 24" aria-hidden="true" class="category-icon"><path d="M19 10c0 5-7 10-7 10S5 15 5 10a7 7 0 1 1 14 0Z"/><circle cx="12" cy="10" r="2.5"/></svg>
+              <span class="category-card-title" id="category-stalking-title">Digital Threats &amp; Stalking</span>
+              <span class="category-card-description" id="category-stalking-desc">Repeated threats, unwanted tracking or attempts to find your location or routine.</span>
+              <span class="category-card-action"><span id="category-stalking-action">View first steps</span><span aria-hidden="true" class="category-arrow">→</span></span>
+            </button>
+          </div>
+
+          <noscript><p class="category-noscript">Enable JavaScript to switch guidance and open the guest support demo.</p></noscript>
+
+          <section id="activeCategoryPanel" class="category-guidance" aria-labelledby="activeCatTitle">
+            <div>
+              <p class="category-label">Immediate demo guidance <span aria-hidden="true">/</span> <span id="activeCatTag">ONLINE HARASSMENT</span></p>
+              <h3 id="activeCatTitle" tabindex="-1" aria-describedby="activeCatSteps">Online Harassment</h3>
+              <p id="activeCatSteps">Capture full-screen screenshots with visible handles, URLs, and timestamps before muting or blocking. Tighten comment/DM permissions and step away for a grounding break.</p>
+            </div>
+            <div class="category-actions">
+              <button type="button" id="activeCatEmergencyBtn" class="btn-editorial category-help-button">Start Emergency Flow</button>
+              <button type="button" onclick="navigateTo('resources')" class="btn-editorial category-resources-button">Safety Guides <span aria-hidden="true">→</span></button>
+            </div>
+          </section>
+
+          <div class="category-guest">
+            <div>
+              <h3>Not sure where to begin?</h3>
+              <p>You can explore the guest support workflow without creating an account.</p>
+            </div>
+            <button type="button" id="categoryGuestHelpBtn" onclick="navigateTo('emergency')" class="btn-editorial category-help-button">Get Help Now <span aria-hidden="true">→</span></button>
+          </div>
+        </div>
+      </section>
+
+            <!-- ---------- SECTION 04: TWO SUPPORT PATHWAYS (GUEST VS REGISTRATION) ---------- -->
+      <section aria-labelledby="pathways-heading" class="border-b-2 border-ink bg-cream py-14 sm:py-20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-8">
+          <div class="space-y-1.5">
+            <span class="font-mono-label text-xs uppercase tracking-widest px-2.5 py-1 bg-lime ink-border-thin font-semibold">SEC 04 / TWO SUPPORT PATHWAYS</span>
+            <h2 id="pathways-heading" class="font-display font-bold text-3xl sm:text-5xl tracking-tight text-ink">
+              Choose how you enter.
+            </h2>
+          </div>
+
+          <div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
+            <!-- Pathway A: Emergency Guest Access -->
+            <section id="sec-emergency-support" aria-labelledby="emergency-support-heading">
+              <div class="emergency-intro">
+                <p class="emergency-label">02 / IMMEDIATE SUPPORT</p>
+                <h3 id="emergency-support-heading">Need help right now?</h3>
+                <p class="emergency-description">If someone is threatening, blackmailing or sharing your private content without consent, explore your next steps without creating an account.</p>
+              </div>
+
+              <ul class="emergency-features">
+                <li>
+                  <svg class="emergency-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4H5v16h7m-3-8h11m-4-4 4 4-4 4"/></svg>
+                  <div><strong>No registration</strong><p>Continue as a guest.</p></div>
+                </li>
+                <li>
+                  <svg class="emergency-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 5 6v5c0 4 2.5 8 7 10 4.5-2 7-6 7-10V6l-7-3Z"/><path d="m9 12 2 2 4-4"/></svg>
+                  <div><strong>Privacy first</strong><p>No sensitive uploads required.</p></div>
+                </li>
+                <li>
+                  <svg class="emergency-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="7" r="3"/><path d="M4 19v-2a5 5 0 0 1 5-5h2a5 5 0 0 1 3 1m2 4 2 2 3-4"/></svg>
+                  <div><strong>Your preference</strong><p>Choose your preferred helper.</p></div>
+                </li>
+                <li>
+                  <svg class="emergency-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19h5v-5h5V9h5M16 5h4v4"/></svg>
+                  <div><strong>Safe next steps</strong><p>Explore reporting and support options.</p></div>
+                </li>
+              </ul>
+
+              <div class="emergency-entry">
+                <button type="button" class="btn-editorial emergency-entry-button" onclick="navigateTo('emergency')">
+                  Get Help Now <span aria-hidden="true">→</span>
+                </button>
+                <p class="emergency-disclosure">MITRO offers a prototype walkthrough only. Use local emergency services for real-time emergency assistance when it is safe to do so. Helper preferences reflect your comfort and choice.</p>
+              </div>
+            </section>
+
+            <!-- Pathway B: Demo Account Registration -->
+            <div class="bg-skyice card-editorial p-6 sm:p-8 flex flex-col justify-between space-y-6">
+              <div class="space-y-3">
+                <div class="flex items-center justify-between">
+                  <span class="px-3 py-1 bg-amber text-ink font-mono-label text-xs font-bold uppercase border border-ink">Pathway 02 • Demo Account</span>
+                  <span class="font-mono-label text-xs text-ink/70">FICTIONAL DEMO ONLY</span>
+                </div>
+                <h3 class="font-display font-bold text-2xl sm:text-3xl text-ink">Registration &amp; Saved Preferences</h3>
+                <p class="text-sm sm:text-base text-ink/80 leading-relaxed">
+                  Explore how a returning survivor profile can store non-sensitive demo preferences—such as preferred helper gender, consent boundaries, and a sample Trusted Circle—in this prototype.
+                </p>
+              </div>
+              <div class="flex flex-wrap gap-3">
+                <button type="button" onclick="navigateTo('register')"
+                  class="btn-editorial px-6 py-3.5 bg-amber text-ink font-display font-bold text-sm sm:text-base cursor-pointer">
+                  Register (Demo) →
+                </button>
+                <button type="button" onclick="navigateTo('login')"
+                  class="btn-editorial px-4 py-3.5 bg-white text-ink font-mono-label text-xs font-semibold uppercase cursor-pointer">
+                  Demo Log In
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ---------- SECTION 08: HOW MITRO WORKS ---------- -->
+      <section id="sec-how-it-works" aria-labelledby="how-heading">
+        <div class="journey-inner">
+          <header class="journey-header">
+            <p class="journey-label">03 / YOUR SUPPORT JOURNEY</p>
+            <h2 id="how-heading">How MITRO works.</h2>
+            <p>Four simple steps to understand your situation and find appropriate support.</p>
+          </header>
+          <ol class="journey-steps" role="list">
+            <li>
+              <div class="journey-marker"><span aria-hidden="true">01</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v11H9l-5 4V5Z"/><path d="M8 10h8m-8 3h5"/></svg></div>
+              <h3>Tell us what happened.</h3>
+              <p>Choose the category that best describes your situation.</p>
+            </li>
+            <li>
+              <div class="journey-marker"><span aria-hidden="true">02</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 5 6v5c0 4 2.5 8 7 10 4.5-2 7-6 7-10V6l-7-3Z"/><path d="m9 12 2 2 4-4"/></svg></div>
+              <h3>Choose your support.</h3>
+              <p>Explore urgent or non-urgent support options.</p>
+            </li>
+            <li>
+              <div class="journey-marker"><span aria-hidden="true">03</span><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="7" r="3"/><path d="M5 20v-2a4 4 0 0 1 4-4h6a4 4 0 0 1 4 4v2"/></svg></div>
+              <h3>Find your helper.</h3>
+              <p>Choose a helper preference based on your comfort.</p>
+            </li>
+            <li>
+              <div class="journey-marker"><span aria-hidden="true">04</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m4 7 2 2 3-4m-5 9 2 2 3-4m3-5h8m-8 7h8m-8 6h8"/></svg></div>
+              <h3>Take your next step.</h3>
+              <p>Explore safety guidance, legitimate reporting and referral options.</p>
+            </li>
+          </ol>
+          <div class="journey-closing">
+            <div><h3>Your safety. Your choices.</h3><p>Explore support at your own pace.</p></div>
+            <a href="#sec-categories" class="btn-editorial journey-cta">Get Started <span aria-hidden="true">→</span></a>
+          </div>
+        </div>
+      </section>
+      <!-- ---------- SECTION 05: PERSONAL HELPER SELECTION ---------- -->
+      <section id="sec-personal-helper" aria-labelledby="helper-heading">
+        <div class="helper-layout">
+          <div class="helper-content">
+            <p class="helper-label">04 / PERSONAL SUPPORT</p>
+            <h2 id="helper-heading">Support on your terms.</h2>
+            <p>Choose a helper preference that makes you feel comfortable and explore your next steps.</p>
+
+            <fieldset class="helper-options">
+              <legend>Who would you feel comfortable speaking with?</legend>
+              <label class="helper-option">
+                <input type="radio" name="personal-helper" value="Female" data-helper="female">
+                <span><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="7" r="3"/><path d="M5 20v-2a4 4 0 0 1 4-4h6a4 4 0 0 1 4 4v2"/></svg>Female helper</span>
+              </label>
+              <label class="helper-option">
+                <input type="radio" name="personal-helper" value="Male" data-helper="male">
+                <span><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="7" r="3"/><path d="M5 20v-2a4 4 0 0 1 4-4h6a4 4 0 0 1 4 4v2"/></svg>Male helper</span>
+              </label>
+              <label class="helper-option">
+                <input type="radio" name="personal-helper" value="No Preference" data-helper="none" checked>
+                <span><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="7" r="3"/><path d="M5 20v-2a4 4 0 0 1 4-4h6a4 4 0 0 1 4 4v2"/></svg>No preference</span>
+              </label>
+            </fieldset>
+
+            <div class="helper-summary" role="status" aria-atomic="true">
+              <p id="helperDemoTag" class="helper-label">Suggested profile</p>
+              <p id="helperDemoStatus">Trusted Friend</p>
+            </div>
+
+            <button type="button" class="btn-editorial helper-cta" onclick="navigateTo('emergency')">Explore Helper Support <span aria-hidden="true">→</span></button>
+            <p class="helper-disclosure">Prototype demonstration. No live helper is assigned.</p>
+          </div>
+
+          <figure id="helper-stage" class="helper-stage" aria-label="Illustrative character profiles">
+            <div class="helper-decor" aria-hidden="true">HERE FOR<br>YOU.</div>
+            <div id="helper-friend-art" class="helper-art helper-art--single">
+              <img src="assets/characters/friend/production_v02/friend_hero_v02.webp" width="721" height="1000" alt="Trusted Friend in sunglasses with his arms crossed" decoding="async">
+            </div>
+            <div id="helper-pair-art" class="helper-art helper-art--pair" hidden>
+              <img src="assets/characters/helper/production_v02/helper_hero_v02.webp" width="734" height="1000" alt="Personal Helper in a coral hijab holding a phone" decoding="async">
+              <img src="assets/characters/guide/production_v02/guide_hero_v02.webp" width="742" height="1000" alt="Digital Safety Guide holding a notebook" decoding="async">
+            </div>
+            <figcaption id="helperDemoCaption" class="helper-bubble">You don't have to do this alone.</figcaption>
+          </figure>
+        </div>
+
+        <ul class="helper-principles" aria-label="Support principles">
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v11H9l-5 4V5Z"/><path d="m9 10 2 2 4-4"/></svg><div><strong>Respectful support</strong><p>Explore support without judgment.</p></div></li>
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 5 6v5c0 4 2.5 8 7 10 4.5-2 7-6 7-10V6l-7-3Z"/><path d="m9 12 2 2 4-4"/></svg><div><strong>Privacy first</strong><p>No sensitive uploads are required for this demonstration.</p></div></li>
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19V5h14m-9 9 3 3 6-7"/></svg><div><strong>Your choice</strong><p>Choose the support pathway and preference that suit your comfort.</p></div></li>
+        </ul>
+      </section>
+
+      <!-- ---------- SECTION 06: TRUSTED CIRCLE ---------- -->
+      <section id="sec-trusted-circle" aria-labelledby="circle-heading" class="trusted-circle">
+        <div class="circle-layout">
+          <div class="circle-intro">
+            <p class="circle-label">05 / YOUR PRIVATE SUPPORT NETWORK</p>
+            <h2 id="circle-heading">Your people.<br />Your circle.</h2>
+            <p>Build a private support network with people you trust. You decide who belongs in your circle and what you share.</p>
+            <ul class="circle-principles">
+              <li>
+                <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="10" width="14" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3m-4 5v2"/></svg>
+                <div><strong>Private by design</strong><p>Choose what you want to share.</p></div>
+              </li>
+              <li>
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21S4 17 4 10V5l8-2 8 2v5c0 7-8 11-8 11Z"/><path d="m9 11 2 2 4-4"/></svg>
+                <div><strong>Consent first</strong><p>Support connections should be mutually agreed.</p></div>
+              </li>
+              <li>
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/><path d="M8 3v6m8 0v6m-6 0v6"/></svg>
+                <div><strong>Your control</strong><p>Manage or remove members whenever you choose.</p></div>
+              </li>
+            </ul>
+          </div>
+
+          <div class="circle-panel">
+            <div class="circle-panel-header">
+              <h3 id="circle-demo-heading">Example support network</h3>
+              <p id="activeCircleCountText" class="circle-label" role="status">4 examples · 3 active</p>
+            </div>
+            <div id="circleNetwork" class="circle-network" aria-hidden="true">
+              <div class="circle-hub">
+                <svg viewBox="0 0 24 24"><circle cx="12" cy="7" r="3"/><path d="M5 20v-2a4 4 0 0 1 4-4h6a4 4 0 0 1 4 4v2"/></svg>
+                <strong>You</strong>
+              </div>
+            </div>
+            <p id="circleMapStatus" class="circle-label" hidden></p>
+            <form id="circleExampleForm" aria-label="Add an example member" class="circle-form">
+              <label>Relationship
+                <select name="relationship">
+                  <option>Friend</option>
+                  <option>Family member</option>
+                  <option>Trusted person</option>
+                  <option>Colleague</option>
+                  <option>Mentor</option>
+                </select>
+              </label>
+              <button type="submit" class="circle-action">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>
+                Add example
+              </button>
+            </form>
+            <details class="circle-members">
+              <summary>Manage example members</summary>
+              <ul id="landingCircleControls" aria-labelledby="circle-demo-heading" class="circle-list"></ul>
+            </details>
+            <noscript><p>Enable JavaScript to try the example network and builder.</p></noscript>
+          </div>
+
+          <div class="circle-entry">
+            <button type="button" onclick="navigateTo('trusted-circle'); document.getElementById('circle-builder-heading').focus({ preventScroll: true });"
+              class="btn-editorial bg-amber text-ink font-display font-bold text-sm px-5 py-3 cursor-pointer">
+              Build Your Trusted Circle <span aria-hidden="true">→</span>
+            </button>
+            <p>Prototype demonstration. No real invitations or notifications are sent.</p>
+          </div>
+        </div>
+      </section>
+
+            <!-- ---------- SECTION 07: REPORTING, CONTENT TAKEDOWN & LEGAL GUIDANCE ---------- -->
+      <section aria-labelledby="legal-heading" class="border-b-2 border-ink bg-white py-14 sm:py-20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-8">
+
+          <div class="space-y-1.5 border-b-2 border-ink pb-6">
+            <span class="font-mono-label text-xs uppercase tracking-widest px-2.5 py-1 bg-amber ink-border-thin font-semibold">SEC 07 / REPORTING, TAKEDOWN &amp; LEGAL</span>
+            <h2 id="legal-heading" class="font-display font-bold text-3xl sm:text-5xl tracking-tight text-ink">
+              Preserve evidence before blocking.
+            </h2>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+            <div class="bg-cream card-editorial p-6 space-y-3">
+              <span class="font-condensed font-extrabold text-4xl text-crimson">01</span>
+              <h3 class="font-display font-bold text-xl">Evidence Preservation</h3>
+              <p class="text-sm text-ink/80 leading-relaxed">
+                Capture full-screen screenshots showing URLs, account handles, dates, and timestamps. Do not alter files; keep an untouched backup before muting or blocking.
+              </p>
+            </div>
+
+            <div class="bg-cream card-editorial p-6 space-y-3">
+              <span class="font-condensed font-extrabold text-4xl text-ink">02</span>
+              <h3 class="font-display font-bold text-xl">Platform Takedowns</h3>
+              <p class="text-sm text-ink/80 leading-relaxed">
+                Report impersonation, non-consensual intimate images, synthetic/AI abuse, and harassment directly through platform safety &amp; hash/takedown channels. (Removal cannot be guaranteed.)
+              </p>
+            </div>
+
+            <div class="bg-cream card-editorial p-6 space-y-3">
+              <span class="font-condensed font-extrabold text-4xl text-ink">03</span>
+              <h3 class="font-display font-bold text-xl">Legal &amp; Referral Overview</h3>
+              <p class="text-sm text-ink/80 leading-relaxed">
+                Consult qualified legal aid, digital rights clinics, or local law enforcement channels appropriate to your jurisdiction when preparing a formal report or complaint.
+              </p>
+            </div>
+          </div>
+
+        </div>
+      </section>
+
+
+      <!-- ---------- SECTION 09: PRIVACY, CONSENT & USER CONTROL ---------- -->
+      <section aria-labelledby="privacy-heading" class="border-b-2 border-ink bg-lime py-14 sm:py-20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-8">
+
+          <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 border-b-2 border-ink pb-6">
+            <div class="space-y-1.5">
+              <span class="font-mono-label text-xs uppercase tracking-widest px-2.5 py-1 bg-cream ink-border-thin font-semibold">SEC 09 / PRIVACY &amp; CONSENT</span>
+              <h2 id="privacy-heading" class="font-display font-bold text-3xl sm:text-5xl tracking-tight text-ink">
+                Consent is reversible and granular.
+              </h2>
+            </div>
+            <button type="button" onclick="navigateTo('privacy')"
+              class="btn-editorial px-5 py-2.5 bg-cream text-ink font-display font-bold text-sm cursor-pointer self-start md:self-auto">
+              Privacy Principles →
+            </button>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-5">
+            <label class="bg-cream ink-border p-5 flex items-start gap-3 cursor-pointer">
+              <input type="checkbox" checked onchange="logConsentChange('Minimal demo footprint')" class="mt-1 w-4 h-4 accent-ink cursor-pointer" />
+              <div class="space-y-1">
+                <p class="font-display font-bold text-base">Minimal Footprint</p>
+                <p class="text-xs sm:text-sm text-ink/80">Never enter real abuse evidence, passwords, or sensitive IDs into this prototype.</p>
+              </div>
+            </label>
+
+            <label class="bg-cream ink-border p-5 flex items-start gap-3 cursor-pointer">
+              <input type="checkbox" checked onchange="logConsentChange('Scoping circle visibility')" class="mt-1 w-4 h-4 accent-ink cursor-pointer" />
+              <div class="space-y-1">
+                <p class="font-display font-bold text-base">Scoped Circle Sharing</p>
+                <p class="text-xs sm:text-sm text-ink/80">Decide which trusted contacts see check-in status versus legal or safety notes.</p>
+              </div>
+            </label>
+
+            <label class="bg-cream ink-border p-5 flex items-start gap-3 cursor-pointer">
+              <input type="checkbox" checked onchange="logConsentChange('Instant guest exit')" class="mt-1 w-4 h-4 accent-ink cursor-pointer" />
+              <div class="space-y-1">
+                <p class="font-display font-bold text-base">No Mandatory Sign-Up</p>
+                <p class="text-xs sm:text-sm text-ink/80">Use guest triage immediately without creating an account or sharing personal details.</p>
+              </div>
+            </label>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- ---------- SECTION 10: DIGITAL SAFETY RESOURCES ---------- -->
+      <section aria-labelledby="res-heading" class="border-b-2 border-ink bg-white py-14 sm:py-20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-8">
+
+          <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 border-b-2 border-ink pb-6">
+            <div class="space-y-1.5">
+              <span class="font-mono-label text-xs uppercase tracking-widest px-2.5 py-1 bg-skyice ink-border-thin font-semibold">SEC 10 / SAFETY RESOURCES</span>
+              <h2 id="res-heading" class="font-display font-bold text-3xl sm:text-5xl tracking-tight text-ink">
+                Practical digital safety guides.
+              </h2>
+            </div>
+            <button type="button" onclick="navigateTo('resources')"
+              class="btn-editorial px-5 py-2.5 bg-amber text-ink font-display font-bold text-sm cursor-pointer self-start sm:self-auto">
+              Browse Full Library →
+            </button>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+            <article class="bg-cream card-editorial p-6 space-y-2.5">
+              <span class="px-2.5 py-0.5 bg-skyice border border-ink font-mono-label text-xs font-semibold">ACCOUNT SECURITY</span>
+              <h3 class="font-display font-bold text-xl">Locking Down Accounts &amp; Sessions</h3>
+              <p class="text-sm text-ink/80">Audit active sessions, rotate email/social passwords, enable authenticator-based 2FA, and remove unfamiliar connected apps.</p>
+            </article>
+
+            <article class="bg-cream card-editorial p-6 space-y-2.5">
+              <span class="px-2.5 py-0.5 bg-amber border border-ink font-mono-label text-xs font-semibold">DEEPFAKES &amp; LEAKS</span>
+              <h3 class="font-display font-bold text-xl">Handling Fake &amp; Leaked Images</h3>
+              <p class="text-sm text-ink/80">Document exact URLs and timestamps calmly, use platform abuse/takedown workflows, and lean on trusted allies for emotional buffer.</p>
+            </article>
+
+            <article class="bg-cream card-editorial p-6 space-y-2.5">
+              <span class="px-2.5 py-0.5 bg-lime border border-ink font-mono-label text-xs font-semibold">PRIVACY HYGIENE</span>
+              <h3 class="font-display font-bold text-xl">Reducing Exposure &amp; Doxxing Risk</h3>
+              <p class="text-sm text-ink/80">Tighten location tags, review public contact lists, and separate public handles from personal recovery accounts.</p>
+            </article>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- ---------- SECTION 11: INTERACTIVE FAQ ACCORDION ---------- -->
+      <section aria-labelledby="faq-heading" class="border-b-2 border-ink bg-cream py-14 sm:py-20">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 space-y-8">
+
+          <div class="space-y-1.5 border-b-2 border-ink pb-6">
+            <span class="font-mono-label text-xs uppercase tracking-widest px-2.5 py-1 bg-amber ink-border-thin font-semibold">SEC 11 / FREQUENT QUESTIONS</span>
+            <h2 id="faq-heading" class="font-display font-bold text-3xl sm:text-5xl tracking-tight text-ink">
+              Frequently asked questions.
+            </h2>
+          </div>
+
+          <div id="faqAccordionContainer" class="space-y-3">
+            <!-- Populated by JS -->
+          </div>
+
+        </div>
+      </section>
+
+      <!-- ---------- SECTION 12: FINAL CTAs ---------- -->
+      <section aria-labelledby="final-cta-heading" class="border-b-2 border-ink bg-amber py-16 sm:py-24">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+          <div class="bg-cream ink-border shadow-editorialLg p-6 sm:p-10 space-y-8">
+            <div class="text-center max-w-3xl mx-auto space-y-3">
+              <span class="font-mono-label text-xs uppercase tracking-widest px-2.5 py-1 bg-lime ink-border-thin font-semibold">SEC 12 / CIRCLE REUNITED</span>
+              <h2 id="final-cta-heading" class="font-display font-bold text-4xl sm:text-6xl tracking-tight text-ink">
+                You don’t have to face it alone.
+              </h2>
+              <p class="font-condensed font-bold italic uppercase text-2xl text-ink">
+                Friends who stand with you.
+              </p>
+            <!-- Reserved artwork area -->
+            <div class="bg-white ink-border-thin p-4" aria-hidden="true">
+                            <svg viewBox="0 0 720 220" class="w-full h-auto block"></svg>
+            </div>
+            <div class="flex flex-wrap items-center justify-center gap-4">
+              <button type="button" onclick="navigateTo('emergency')"
+                class="btn-editorial px-7 py-4 bg-crimson text-white font-display font-bold text-base cursor-pointer">
+                Get Help Now (No Registration)
+              </button>
+              <button type="button" onclick="navigateTo('register')"
+                class="btn-editorial px-7 py-4 bg-amber text-ink font-display font-bold text-base cursor-pointer">
+                Register Demo Account
+              </button>
+            </div>
+          </div>
+
+        </div>
+      </section>
+
+    </div>
+
+        <!-- =====================================================================
+         DEDICATED SECONDARY VIEWS (REACHABLE FROM NAV, CARDS, AND CTAs)
+         ===================================================================== -->
+
+    <!-- VIEW 2: EMERGENCY ASSISTANCE -->
+    <section id="view-emergency" class="page-view hidden py-12 sm:py-16">
+      <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 space-y-8">
+        <div class="flex flex-wrap items-center justify-between gap-3 border-b-2 border-ink pb-5">
+          <div>
+            <span class="px-2.5 py-1 bg-crimson text-white font-mono-label text-xs font-bold uppercase">EMERGENCY GUEST ACCESS • NO SIGN-UP</span>
+            <h1 class="font-display font-bold text-3xl sm:text-5xl mt-2">Emergency Assistance</h1>
+          </div>
+          <button type="button" onclick="navigateTo('landing')" class="btn-editorial px-4 py-2 bg-cream font-mono-label text-xs font-semibold uppercase cursor-pointer">
+            ← Back to Landing
+          </button>
+        </div>
+
+        <div class="bg-white card-editorial p-6 sm:p-8 space-y-6">
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+            <div class="space-y-2">
+              <label for="emConcernSelect" class="block font-mono-label text-xs font-bold uppercase">1. Primary Concern</label>
+              <select id="emConcernSelect" onchange="updateEmergencyPreview()" class="w-full p-3 bg-cream ink-border-thin font-body text-sm">
+                <option value="Online Harassment">Online Harassment</option>
+                <option value="Leaked Private Images">Leaked Private Images</option>
+                <option value="AI-Generated Fake Images">AI-Generated Fake Images (Deepfakes)</option>
+                <option value="Impersonation">Impersonation</option>
+                <option value="Blackmail / Sextortion">Blackmail / Sextortion</option>
+                <option value="Digital Threats & Stalking">Digital Threats &amp; Stalking</option>
+              </select>
+            </div>
+
+            <div class="space-y-2">
+              <label for="emHelperSelect" class="block font-mono-label text-xs font-bold uppercase">2. Helper Preference</label>
+              <select id="emHelperSelect" onchange="updateEmergencyPreview()" class="w-full p-3 bg-cream ink-border-thin font-body text-sm">
+                <option value="Female">Female Helper</option>
+                <option value="Male">Male Helper</option>
+                <option value="No Preference" selected>No Preference</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="space-y-2">
+            <label for="emCheckinRange" class="block font-mono-label text-xs font-bold uppercase">
+              3. Grounding / Calm Check-In: <span id="emCheckinLabel" class="px-2 py-0.5 bg-amber border border-ink">2 / 5 (Tense)</span>
+            </label>
+            <input id="emCheckinRange" type="range" min="1" max="5" value="2" oninput="updateEmergencyPreview()" class="w-full accent-crimson cursor-pointer" />
+          </div>
+
+          <div id="emPlanCard" class="p-5 bg-skyice ink-border-thin space-y-2">
+            <p class="font-mono-label text-xs font-bold uppercase">Instant Demo Triage &amp; Safety Plan Preview</p>
+            <p id="emPlanText" class="text-sm text-ink leading-relaxed"></p>
+          </div>
+
+          <div class="flex flex-wrap gap-3">
+            <button type="button" onclick="navigateTo('trusted-circle')" class="btn-editorial px-5 py-3 bg-lime font-display font-bold text-sm cursor-pointer">
+              Review Trusted Circle →
+            </button>
+            <button type="button" onclick="navigateTo('resources')" class="btn-editorial px-5 py-3 bg-amber font-display font-bold text-sm cursor-pointer">
+              Safety Guides →
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- VIEW 3: REGISTRATION (FICTIONAL DEMO ONLY) -->
+    <section id="view-register" class="page-view hidden py-12 sm:py-16">
+      <div class="max-w-2xl mx-auto px-4 sm:px-6 lg:px-8 space-y-6">
+        <div class="flex items-center justify-between border-b-2 border-ink pb-4">
+          <h1 class="font-display font-bold text-3xl sm:text-4xl">Register (Demo Only)</h1>
+          <button type="button" onclick="navigateTo('landing')" class="btn-editorial px-3.5 py-2 bg-cream font-mono-label text-xs font-semibold uppercase cursor-pointer">
+            ← Landing
+          </button>
+        </div>
+
+        <form id="demoRegisterForm" class="bg-white card-editorial p-6 sm:p-8 space-y-4">
+          <p class="text-xs font-mono-label bg-amber/60 p-3 border border-ink">
+            Fictional prototype only. Use a pseudonym—do not enter real passwords, real personal data, or abuse evidence.
+          </p>
+          <div>
+            <label class="block font-mono-label text-xs font-bold uppercase mb-1">Display Alias (Demo)</label>
+            <input id="regAlias" type="text" required placeholder="e.g., Maya_Demo" class="w-full p-3 bg-cream ink-border-thin text-sm" />
+          </div>
+          <div>
+            <label class="block font-mono-label text-xs font-bold uppercase mb-1">Default Helper Preference</label>
+            <select id="regHelper" class="w-full p-3 bg-cream ink-border-thin text-sm">
+              <option value="Female">Female</option>
+              <option value="Male">Male</option>
+              <option value="No Preference">No Preference</option>
+            </select>
+          </div>
+          <label class="flex items-start gap-2.5 text-xs sm:text-sm">
+            <input type="checkbox" required class="mt-1 accent-ink" />
+            <span>I understand this is a non-production hackathon prototype with no live human helpers or real emergency dispatch.</span>
+          </label>
+          <button type="submit" class="btn-editorial w-full py-3.5 bg-amber font-display font-bold text-sm sm:text-base cursor-pointer">
+            Create Demo Session Profile
+          </button>
+          <p id="regFeedback" class="text-xs font-mono-label text-ink font-semibold"></p>
+        </form>
+      </div>
+    </section>
+
+    <!-- VIEW 4: LOGIN (FICTIONAL DEMO ONLY) -->
+    <section id="view-login" class="page-view hidden py-12 sm:py-16">
+      <div class="max-w-xl mx-auto px-4 sm:px-6 lg:px-8 space-y-6">
+        <div class="flex items-center justify-between border-b-2 border-ink pb-4">
+          <h1 class="font-display font-bold text-3xl sm:text-4xl">Demo Log In</h1>
+          <button type="button" onclick="navigateTo('landing')" class="btn-editorial px-3.5 py-2 bg-cream font-mono-label text-xs font-semibold uppercase cursor-pointer">
+            ← Landing
+          </button>
+        </div>
+
+        <form id="demoLoginForm" class="bg-white card-editorial p-6 sm:p-8 space-y-4">
+          <p class="text-xs font-mono-label bg-skyice p-3 border border-ink">
+            Simulated sign-in for prototype testing only. Do not enter real credentials.
+          </p>
+          <div>
+            <label class="block font-mono-label text-xs font-bold uppercase mb-1">Demo Alias</label>
+            <input id="loginAlias" type="text" required placeholder="Maya_Demo" class="w-full p-3 bg-cream ink-border-thin text-sm" />
+          </div>
+          <button type="submit" class="btn-editorial w-full py-3.5 bg-lime font-display font-bold text-sm cursor-pointer">
+            Sign In to Demo View
+          </button>
+          <p id="loginFeedback" class="text-xs font-mono-label text-ink font-semibold"></p>
+        </form>
+      </div>
+    </section>
+
+    <!-- VIEW 5: HOW IT WORKS -->
+    <section id="view-how-it-works" class="page-view hidden py-12 sm:py-16">
+      <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 space-y-6">
+        <div class="flex items-center justify-between border-b-2 border-ink pb-4">
+          <h1 class="font-display font-bold text-3xl sm:text-5xl">How MITRO Works</h1>
+          <button type="button" onclick="navigateTo('landing')" class="btn-editorial px-3.5 py-2 bg-cream font-mono-label text-xs font-semibold uppercase cursor-pointer">
+            ← Landing
+          </button>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
+          <div class="bg-white card-editorial p-6 space-y-2">
+            <span class="font-mono-label text-xs font-bold px-2 py-0.5 bg-crimson text-white">01 • INSTANT ENTRY</span>
+            <h2 class="font-display font-bold text-xl">No Gatekeeping in Crisis</h2>
+            <p class="text-sm text-ink/80">Visitors can open Emergency Assistance immediately without creating an account or waiting on animations.</p>
+          </div>
+          <div class="bg-white card-editorial p-6 space-y-2">
+            <span class="font-mono-label text-xs font-bold px-2 py-0.5 bg-amber border border-ink">02 • HELPER CHOICE</span>
+            <h2 class="font-display font-bold text-xl">Male, Female, or No Preference</h2>
+            <p class="text-sm text-ink/80">Preference controls tailor the demonstration stance and support framing around what feels safest to you.</p>
+          </div>
+          <div class="bg-white card-editorial p-6 space-y-2">
+            <span class="font-mono-label text-xs font-bold px-2 py-0.5 bg-lime border border-ink">03 • TRUSTED CIRCLE</span>
+            <h2 class="font-display font-bold text-xl">Consent-First Ally Network</h2>
+            <p class="text-sm text-ink/80">Define fictional demo contacts, roles, and sharing boundaries so support stays intentional.</p>
+          </div>
+          <div class="bg-white card-editorial p-6 space-y-2">
+            <span class="font-mono-label text-xs font-bold px-2 py-0.5 bg-skyice border border-ink">04 • EVIDENCE &amp; REFERRALS</span>
+            <h2 class="font-display font-bold text-xl">Structured Next Steps</h2>
+            <p class="text-sm text-ink/80">Preserve timestamps and URLs before blocking, review takedown options, and check legal/support pathways.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- VIEW 6: INTERACTIVE TRUSTED CIRCLE -->
+    <section id="view-trusted-circle" class="page-view hidden py-12 sm:py-16">
+      <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 space-y-6">
+        <div class="flex items-center justify-between border-b-2 border-ink pb-4">
+          <h1 id="circle-builder-heading" tabindex="-1" class="font-display font-bold text-3xl sm:text-5xl">Interactive Trusted Circle</h1>
+          <button type="button" onclick="navigateTo('landing')" class="btn-editorial px-3.5 py-2 bg-cream font-mono-label text-xs font-semibold uppercase cursor-pointer">
+            ← Landing
+          </button>
+        </div>
+
+        <div class="bg-white card-editorial p-6 space-y-4">
+          <p class="text-xs font-mono-label bg-amber/60 p-3 border border-ink">
+            Prototype demonstration. No real invitations or notifications are sent. Use fictional names and roles only.
+          </p>
+          <form id="addCircleMemberForm" class="circle-form circle-builder-form">
+            <label>Fictional name
+              <input id="newMemberName" type="text" required maxlength="40" placeholder="e.g., Nadia" />
+            </label>
+            <label>Relationship
+              <select name="relationship">
+                <option>Friend</option>
+                <option>Family member</option>
+                <option>Trusted person</option>
+                <option>Colleague</option>
+                <option>Mentor</option>
+              </select>
+            </label>
+            <label>Fictional support role
+              <input id="newMemberRole" type="text" required maxlength="60" placeholder="e.g., Check-in" />
+            </label>
+            <button type="submit" class="btn-editorial px-4 py-3 bg-lime font-display font-bold text-sm cursor-pointer">
+              Simulate invitation
+            </button>
+          </form>
+          <p id="circleBuilderCount" class="circle-label" role="status"></p>
+          <ul id="fullCircleList" class="circle-list" aria-label="Simulated Trusted Circle members"></ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- VIEW 7: DIGITAL SAFETY RESOURCES -->
+    <section id="view-resources" class="page-view hidden py-12 sm:py-16">
+      <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 space-y-6">
+        <div class="flex flex-wrap items-center justify-between gap-3 border-b-2 border-ink pb-4">
+          <h1 class="font-display font-bold text-3xl sm:text-5xl">Digital Safety Resources</h1>
+          <button type="button" onclick="navigateTo('landing')" class="btn-editorial px-3.5 py-2 bg-cream font-mono-label text-xs font-semibold uppercase cursor-pointer">
+            ← Landing
+          </button>
+        </div>
+
+        <div class="flex flex-wrap gap-2">
+          <button type="button" onclick="filterResources('all')" class="res-filter-btn px-3.5 py-1.5 bg-amber ink-border-thin font-mono-label text-xs font-bold uppercase cursor-pointer">All</button>
+          <button type="button" onclick="filterResources('account')" class="res-filter-btn px-3.5 py-1.5 bg-cream ink-border-thin font-mono-label text-xs uppercase cursor-pointer">Account Lockdown</button>
+          <button type="button" onclick="filterResources('images')" class="res-filter-btn px-3.5 py-1.5 bg-cream ink-border-thin font-mono-label text-xs uppercase cursor-pointer">Leaks &amp; Deepfakes</button>
+          <button type="button" onclick="filterResources('privacy')" class="res-filter-btn px-3.5 py-1.5 bg-cream ink-border-thin font-mono-label text-xs uppercase cursor-pointer">Privacy Hygiene</button>
+        </div>
+
+        <div id="resourceLibraryGrid" class="grid grid-cols-1 md:grid-cols-2 gap-5"></div>
+      </div>
+    </section>
+
+    <!-- VIEW 8: ABOUT MITRO -->
+    <section id="view-about" class="page-view hidden py-12 sm:py-16">
+      <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 space-y-6">
+        <div class="flex items-center justify-between border-b-2 border-ink pb-4">
+          <h1 class="font-display font-bold text-3xl sm:text-5xl">About MITRO (মিত্র)</h1>
+          <button type="button" onclick="navigateTo('landing')" class="btn-editorial px-3.5 py-2 bg-cream font-mono-label text-xs font-semibold uppercase cursor-pointer">
+            ← Landing
+          </button>
+        </div>
+        <div class="bg-white card-editorial p-6 sm:p-8 space-y-4 text-sm sm:text-base text-ink/85 leading-relaxed">
+          <p class="font-condensed font-bold italic uppercase text-2xl text-ink">Friends who stand with you.</p>
+          <p>
+            MITRO (মিত্র) explores calm, low-friction digital safety support for survivors of technology-facilitated gender-based violence (TFGBV), pairing expressive vector storytelling with immediate guest triage and consent-first circle tools.
+          </p>
+          <p class="text-xs font-mono-label bg-amber/50 p-3 border border-ink">
+            Prototype Disclaimer: Built as a hackathon demonstration using fictional data only. It does not provide live human support, emergency dispatch, legal counsel, or guaranteed content removal.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- VIEW 9: PRIVACY PRINCIPLES -->
+    <section id="view-privacy" class="page-view hidden py-12 sm:py-16">
+      <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 space-y-6">
+        <div class="flex items-center justify-between border-b-2 border-ink pb-4">
+          <h1 class="font-display font-bold text-3xl sm:text-5xl">Privacy Principles</h1>
+          <button type="button" onclick="navigateTo('landing')" class="btn-editorial px-3.5 py-2 bg-cream font-mono-label text-xs font-semibold uppercase cursor-pointer">
+            ← Landing
+          </button>
+        </div>
+        <div class="bg-lime card-editorial p-6 sm:p-8 space-y-3 text-sm text-ink leading-relaxed">
+          <p><strong>1. Zero Mandatory Registration:</strong> Emergency triage is open immediately without sign-up.</p>
+          <p><strong>2. Consent &amp; Granularity:</strong> Trusted Circle roles and boundaries are explicit and adjustable.</p>
+          <p><strong>3. No Sensitive Evidence Collection:</strong> Never submit real abuse evidence, personal IDs, or real credentials in this prototype.</p>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ==================== (13) EDITORIAL FOOTER ==================== -->
+  <footer class="bg-ink text-cream border-t-2 border-ink py-12">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-8">
+      <div class="grid grid-cols-1 md:grid-cols-12 gap-8 items-start">
+        <div class="md:col-span-5 space-y-2">
+          <div class="flex items-baseline gap-2">
+            <span class="font-display font-bold text-2xl text-cream">MITRO</span>
+            <span class="font-display font-bold text-lg text-amber">মিত্র</span>
+          </div>
+          <p class="font-condensed font-bold italic uppercase text-xl text-lime">Friends who stand with you.</p>
+          <p class="text-xs text-cream/75 leading-relaxed">
+            Hackathon prototype for TFGBV digital safety support. Fictional demonstration data only—no real personal data, no live helpers, no emergency dispatch, and no guaranteed content takedown.
+          </p>
+        </div>
+
+        <div class="md:col-span-7 flex flex-wrap gap-2 font-mono-label text-xs">
+          <button type="button" onclick="navigateTo('landing')" class="px-3 py-1.5 bg-cream/10 hover:bg-amber hover:text-ink cursor-pointer">Landing</button>
+          <button type="button" onclick="navigateTo('emergency')" class="px-3 py-1.5 bg-crimson text-white font-bold cursor-pointer">Emergency Help</button>
+          <button type="button" onclick="navigateTo('how-it-works')" class="px-3 py-1.5 bg-cream/10 hover:bg-amber hover:text-ink cursor-pointer">How It Works</button>
+          <button type="button" onclick="navigateTo('trusted-circle')" class="px-3 py-1.5 bg-cream/10 hover:bg-amber hover:text-ink cursor-pointer">Trusted Circle</button>
+          <button type="button" onclick="navigateTo('resources')" class="px-3 py-1.5 bg-cream/10 hover:bg-amber hover:text-ink cursor-pointer">Resources</button>
+          <button type="button" onclick="navigateTo('about')" class="px-3 py-1.5 bg-cream/10 hover:bg-amber hover:text-ink cursor-pointer">About</button>
+          <button type="button" onclick="navigateTo('privacy')" class="px-3 py-1.5 bg-cream/10 hover:bg-amber hover:text-ink cursor-pointer">Privacy</button>
+          <button type="button" onclick="navigateTo('register')" class="px-3 py-1.5 bg-amber text-ink font-bold cursor-pointer">Register</button>
+          <button type="button" onclick="navigateTo('login')" class="px-3 py-1.5 bg-cream/10 hover:bg-amber hover:text-ink cursor-pointer">Log In</button>
+        </div>
+      </div>
+
+      <div class="pt-6 border-t border-cream/15 flex flex-wrap items-center justify-between gap-2 text-[11px] font-mono-label text-cream/65">
+        <span>MITRO (মিত্র) • PROTOTYPE DEMONSTRATION ONLY</span>
+        <span id="footerStatusNote">Ready • Keyboard &amp; Reduced-Motion Supported</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ==================== INTERACTIVE APPLICATION SCRIPT ==================== -->
+  <script src="scripts/state.js"></script>
+  <script src="scripts/navigation.js"></script>
+  <script src="scripts/categories.js"></script>
+  <script src="scripts/helper.js"></script>
+  <script src="scripts/trusted-circle.js"></script>
+  <script src="scripts/emergency.js"></script>
+  <script src="scripts/auth.js"></script>
+  <script src="scripts/privacy.js"></script>
+  <script src="scripts/resources.js"></script>
+  <script src="scripts/faq.js"></script>
+  <script src="scripts/main.js"></script>
+  <script src="scripts/hero.js"></script>
+</body>
+</html>

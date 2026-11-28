@@ -1,0 +1,139 @@
+
+# ============================================================
+# MITRO - Git Ignore Configuration
+# ============================================================
+
+# ------------------------------------------------------------
+# 01. Artwork and production assets
+# Temporarily excluded until the asset upload phase
+# ------------------------------------------------------------
+
+/assets/
+
+# ------------------------------------------------------------
+# 02. Character asset processing tools
+# ------------------------------------------------------------
+
+/scripts/asset_pipeline/
+
+# ------------------------------------------------------------
+# 03. Design references and experimental prototypes
+# ------------------------------------------------------------
+
+/design_references/
+/prototypes/
+
+# ------------------------------------------------------------
+# 04. Local archives, checkpoints and backups
+# ------------------------------------------------------------
+
+/archive/
+/archives/
+/backups/
+/checkpoints/
+/MITRO_ARCHIVE/
+
+*.bak
+*.backup
+*.old
+*.tmp
+*.swp
+*.swo
+*~
+
+# ------------------------------------------------------------
+# 05. Environment variables and sensitive configuration
+# ------------------------------------------------------------
+
+.env
+.env.*
+!.env.example
+!.env.sample
+
+*.pem
+*.key
+*.p12
+
+credentials.json
+secrets.json
+service-account.json
+
+# ------------------------------------------------------------
+# 06. Dependencies and package manager caches
+# ------------------------------------------------------------
+
+node_modules/
+.npm/
+.pnpm-store/
+.yarn/cache/
+.yarn/unplugged/
+
+# ------------------------------------------------------------
+# 07. Build and generated output
+# ------------------------------------------------------------
+
+/dist/
+/build/
+/out/
+/coverage/
+.cache/
+.parcel-cache/
+.vite/
+.next/
+.nuxt/
+
+# ------------------------------------------------------------
+# 08. Python environments and generated files
+# ------------------------------------------------------------
+
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+
+# ------------------------------------------------------------
+# 09. Logs and debugging files
+# ------------------------------------------------------------
+
+*.log
+logs/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# ------------------------------------------------------------
+# 10. IDE and editor settings
+# ------------------------------------------------------------
+
+.vscode/
+.idea/
+.history/
+*.code-workspace
+
+# ------------------------------------------------------------
+# 11. Operating system files
+# ------------------------------------------------------------
+
+.DS_Store
+Thumbs.db
+Desktop.ini
+.Trash-*
+.directory
+
+# ------------------------------------------------------------
+# 12. Compressed archives
+# ------------------------------------------------------------
+
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+*.rar
+*.7z
+
+# ============================================================
+# END OF CONFIGURATION
+# ============================================================

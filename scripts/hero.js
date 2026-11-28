@@ -59,7 +59,6 @@
     const bubbleWidth = bubble.offsetWidth;
     if (!stageWidth || !bubbleWidth) return;
 
-    // Measure layout boxes outside the entrance and idle transforms.
     const actors = cast.filter(({ actor }) => !actor.hidden).map(({ actor, cue }) => {
       const width = actor.offsetWidth;
       const left = actor.offsetLeft - width / 2;
@@ -87,7 +86,6 @@
     let left = centeredLeft;
     let anchorTop = artTopAt(left);
     if (speaker) {
-      // Try the sides of neighboring artwork while keeping the pointer on the speaker.
       for (const actor of actors) {
         for (const edge of [actor.left - bubbleWidth - inset, actor.right + inset]) {
           const candidate = clampLeft(edge);
@@ -141,7 +139,6 @@
       idle.style.transform = `translateY(${breathe}px)`;
     }
 
-    // Keep each line visible until the next cue, with one bubble on every viewport.
     const message = messages.findLast(cue => time >= cue.showAt);
     bubble.hidden = !message;
     if (!message) delete bubble.dataset.kind;

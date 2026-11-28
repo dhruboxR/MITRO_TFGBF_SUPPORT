@@ -1,0 +1,35 @@
+/* Editorial hand-drawn underline & accent strokes */
+.ink-border {
+  border: 2px solid #191919;
+}
+
+.ink-border-thin {
+  border: 1.5px solid #191919;
+}
+
+.btn-editorial {
+  border: 2px solid #191919;
+  box-shadow: 4px 4px 0px #191919;
+  transition: transform 140ms ease, box-shadow 140ms ease, background-color 140ms ease;
+}
+
+.btn-editorial:hover {
+  transform: translate(-1.5px, -1.5px);
+  box-shadow: 5.5px 5.5px 0px #191919;
+}
+
+.btn-editorial:active {
+  transform: translate(2px, 2px);
+  box-shadow: 2px 2px 0px #191919;
+}
+
+.card-editorial {
+  border: 2px solid #191919;
+  box-shadow: 5px 5px 0px #191919;
+  transition: transform 180ms ease, box-shadow 180ms ease;
+}
+
+.card-editorial:hover {
+  transform: translate(-2px, -2px);
+  box-shadow: 7px 7px 0px #191919;
+}

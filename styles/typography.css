@@ -1,0 +1,11 @@
+h1, h2, h3, h4, .font-display {
+  font-family: 'Space Grotesk', 'Noto Sans Bengali', sans-serif;
+}
+
+.font-condensed {
+  font-family: 'Barlow Condensed', 'Noto Sans Bengali', sans-serif;
+}
+
+.font-mono-label {
+  font-family: 'JetBrains Mono', 'IBM Plex Mono', monospace;
+}

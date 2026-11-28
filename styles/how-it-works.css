@@ -1,0 +1,151 @@
+#sec-how-it-works {
+  padding: clamp(2rem, 5vw, 5rem) var(--space-hero);
+  border-bottom: 2px solid var(--color-charcoal);
+  background: var(--color-cream);
+  color: var(--color-charcoal);
+  font-family: var(--font-body);
+}
+
+#sec-how-it-works .journey-inner {
+  width: min(100%, 76rem);
+  margin-inline: auto;
+}
+
+#sec-how-it-works .journey-label {
+  color: var(--color-teal);
+  font: 600 var(--size-label)/1.5 var(--font-label);
+  letter-spacing: .07em;
+}
+
+#sec-how-it-works h2 {
+  margin-block: .32rem .55rem;
+  font: 700 clamp(2rem, 4.5vw, 4rem)/1 var(--font-heading);
+  letter-spacing: -.055em;
+}
+
+#sec-how-it-works h3 { font: 700 1.15rem/1.2 var(--font-heading); }
+#sec-how-it-works p:not(.journey-label) { color: var(--color-muted-text); line-height: 1.5; }
+
+#sec-how-it-works .journey-steps {
+  --step-gap: 1.15rem;
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: var(--step-gap);
+  margin: 1.4rem 0;
+  list-style: none;
+}
+
+#sec-how-it-works .journey-steps li {
+  position: relative;
+  min-width: 0;
+  padding: .9rem;
+  border: 1px solid var(--color-charcoal);
+  background: var(--color-white);
+}
+
+#sec-how-it-works .journey-steps li:nth-child(2) { background: var(--color-peach); }
+#sec-how-it-works .journey-steps li:nth-child(3) { background: var(--color-ice-blue); }
+#sec-how-it-works .journey-steps li:not(:last-child)::after {
+  content: "";
+  position: absolute;
+  left: 100%;
+  top: 50%;
+  width: calc(var(--step-gap) + 1px);
+  border-top: 1px solid var(--color-charcoal);
+  transform-origin: left center;
+}
+
+#sec-how-it-works .journey-marker {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: .55rem;
+  color: var(--color-teal);
+}
+
+#sec-how-it-works .journey-marker span { font: 800 3.1rem/.85 var(--font-editorial); }
+
+#sec-how-it-works .journey-marker svg {
+  width: 1.45rem;
+  height: 1.45rem;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.65;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+#sec-how-it-works .journey-steps p { margin-top: .4rem; font-size: .9rem; }
+
+#sec-how-it-works .journey-closing {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: .85rem;
+  padding: 1rem;
+  border-block: 1px solid var(--color-charcoal);
+  background: var(--color-white);
+}
+
+#sec-how-it-works .journey-cta {
+  display: inline-flex;
+  align-items: center;
+  gap: .65rem;
+  min-height: 44px;
+  padding: .6rem .95rem;
+  background: var(--amber);
+  color: var(--color-charcoal);
+  font: 700 .95rem/1.2 var(--font-heading);
+}
+
+#sec-how-it-works .journey-cta:focus-visible {
+  outline: var(--focus-ring);
+  outline-offset: 4px;
+}
+
+@media (max-width: 62rem) {
+  #sec-how-it-works .journey-steps { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  #sec-how-it-works .journey-steps li:nth-child(2)::after { content: none; }
+}
+
+@media (max-width: 38rem) {
+  #sec-how-it-works .journey-steps { grid-template-columns: minmax(0, 1fr); }
+  #sec-how-it-works .journey-steps li:not(:last-child)::after {
+    content: "";
+    top: 100%;
+    left: 1.6rem;
+    width: 0;
+    height: calc(var(--step-gap) + 1px);
+    border-top: 0;
+    border-left: 1px solid var(--color-charcoal);
+    transform-origin: center top;
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  #sec-how-it-works.journey-entered .journey-header,
+  #sec-how-it-works.journey-entered .journey-steps li {
+    animation: mitro-journey-rise 300ms ease-out both;
+  }
+  #sec-how-it-works.journey-entered .journey-steps li:nth-child(2) { animation-delay: 120ms; }
+  #sec-how-it-works.journey-entered .journey-steps li:nth-child(3) { animation-delay: 240ms; }
+  #sec-how-it-works.journey-entered .journey-steps li:nth-child(4) { animation-delay: 360ms; }
+  #sec-how-it-works.journey-entered .journey-steps li::after {
+    animation: mitro-journey-connect 400ms ease-out 120ms both;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  #sec-how-it-works .journey-cta:is(:hover, :active) { transform: none; }
+}
+
+@keyframes mitro-journey-rise {
+  from { opacity: .82; transform: translateY(8px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes mitro-journey-connect {
+  from { transform: scale(.2); }
+  to { transform: scale(1); }
+}

@@ -1,0 +1,16 @@
+/* Reduced motion support */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .btn-editorial,
+  .card-editorial,
+  .animate-dash-flow {
+    animation: none !important;
+    transition: none !important;
+  }
+  .typewriter-caret {
+    animation: none !important;
+    opacity: 1 !important;
+  }
+}

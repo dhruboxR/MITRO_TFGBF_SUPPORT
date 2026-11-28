@@ -1,0 +1,18 @@
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--cream);
+  color: var(--ink);
+  font-family: 'DM Sans', 'Noto Sans Bengali', sans-serif;
+  overflow-x: hidden;
+}
+
+/* Accessible custom focus outline */
+:focus-visible {
+  outline: 3px solid #191919;
+  outline-offset: 2px;
+  background-color: #D5EB72;
+  color: #191919;
+}

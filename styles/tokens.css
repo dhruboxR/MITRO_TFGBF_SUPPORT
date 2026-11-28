@@ -1,0 +1,39 @@
+:root {
+  --cream: #F0EEE2;
+  --ink: #191919;
+  --crimson: #E51C23;
+  --amber: #F8BE36;
+  --lime: #D5EB72;
+  --skyice: #DCECF1;
+
+  --color-peach: #FFE0B5;
+  --color-charcoal: #242424;
+  --color-white: #FFFDF6;
+  --color-emergency: #B9362D;
+  --color-orange: #F49A43;
+  --color-cream: #F0EEE2;
+  --color-ice-blue: #DCECF1;
+  --color-teal: #126B70;
+  --color-muted-text: #655446;
+  --font-heading: "Space Grotesk", "Noto Sans Bengali", system-ui, sans-serif;
+  --font-editorial: "Barlow Condensed", Impact, sans-serif;
+  --font-body: "DM Sans", "Noto Sans Bengali", system-ui, sans-serif;
+  --font-label: "JetBrains Mono", ui-monospace, monospace;
+  --size-copy: 1rem;
+  --size-label: .6875rem;
+  --size-hero-heading: clamp(2.6rem, 4.2vw, 5.25rem);
+  --space-page: clamp(.75rem, 1.55vw, 1.5rem);
+  --space-hero: clamp(1.25rem, 3.4vw, 3.5rem);
+  --radius-canvas: clamp(1.125rem, 2.6vw, 2.5rem);
+  --radius-pill: 999px;
+  --container-site: 100rem;
+  --motion-interactive: 160ms;
+  --motion-enter: 760ms;
+  --motion-idle: 5200ms;
+  --ease-enter: cubic-bezier(.22, 1, .36, 1);
+  --focus-ring: 3px solid var(--color-teal);
+  --layer-cast: 1;
+  --layer-outline: 2;
+  --layer-message: 3;
+  --layer-nav: 40;
+}
